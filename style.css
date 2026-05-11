@@ -1,0 +1,87 @@
+body {
+    font-family: "Noto Sans JP", sans-serif;
+    background: #F7F3EE;
+    color: #2B2B2B;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Fixed header */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 25px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    z-index: 1000;
+
+    box-sizing: border-box;
+}
+
+.logo {
+    font-family: "Zen Maru Gothic", sans-serif;
+    font-weight: 700;
+}
+
+nav {
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #2B2B2B;
+}
+
+/* Push content below fixed header */
+.hero {
+    padding-top: 100px;
+    text-align: center;
+    padding-bottom: 60px;
+}
+
+.hero h1 {
+    font-family: "Zen Maru Gothic", sans-serif;
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+button {
+    background: #7A9B76;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+* {
+    box-sizing: border-box;
+}
+footer {
+    background: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
+}
+
+.footer-content img {
+    width: 24px;
+    height: 24px;
+    margin: 0 8px;
+    vertical-align: middle;
+}
