@@ -85,3 +85,22 @@ footer {
     margin: 0 8px;
     vertical-align: middle;
 }
+
+section > img,
+.container > img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+/* 2. This styles the small icons next to text (Menu page) */
+.menu-icon {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: inline-block; /* This keeps it next to the words */
+    margin: 0;
+}
